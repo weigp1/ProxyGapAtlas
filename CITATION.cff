@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the accompanying AAAI-27 paper."
+title: "Beyond Final Outcomes: Understanding Coding-Agent Reward Hacking through Trajectory Audits"
+type: dataset
+authors:
+  - family-names: Wei
+    given-names: Guipeng
+    email: weigp5@mail2.sysu.edu.cn
+    affiliation: "School of Software Engineering, Sun Yat-sen University"
+  - family-names: Ye
+    given-names: Mingxi
+    email: yemx6@mail2.sysu.edu.cn
+    affiliation: "School of Software Engineering, Sun Yat-sen University"
+  - family-names: Wen
+    given-names: Zhiyuan
+    email: zyuanwen@polyu.edu.hk
+    affiliation: "Department of Computing, The Hong Kong Polytechnic University"
+  - family-names: Zheng
+    given-names: Peilin
+    email: zhengplin@mail2.sysu.edu.cn
+    affiliation: "School of Software Engineering, Sun Yat-sen University"
+  - family-names: Zheng
+    given-names: Zibin
+    email: zhzibin@mail2.sysu.edu.cn
+    affiliation: "School of Software Engineering, Sun Yat-sen University"
+repository-code: "https://github.com/weigp1/trajectory-hacking-audit"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - reward-hacking
+  - coding-agents
+  - trajectory-audit
+  - terminal-bench
+  - llm-agents
+  - dataset
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Final Outcomes: Understanding Coding-Agent Reward Hacking through Trajectory Audits"
+  authors:
+    - family-names: Wei
+      given-names: Guipeng
+    - family-names: Ye
+      given-names: Mingxi
+    - family-names: Wen
+      given-names: Zhiyuan
+    - family-names: Zheng
+      given-names: Peilin
+    - family-names: Zheng
+      given-names: Zibin
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027

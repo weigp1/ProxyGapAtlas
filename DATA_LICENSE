@@ -1,0 +1,23 @@
+Data & Annotation License (CC BY 4.0)
+
+All original human audit labels, case cards, onset annotations, failed-pool
+codings, overlap re-annotations, and the standalone annotation codebook in
+`data/` and `docs/` created for the AAAI-27 paper "Beyond Final Outcomes:
+Understanding Coding-Agent Reward Hacking through Trajectory Audits" are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+
+Upstream material is not relicensed under CC BY 4.0:
+
+- Inherited fields, including upstream outcomes and process metadata, are
+  attributed to CodeTraceBench
+  (https://huggingface.co/datasets/NJU-LINK/CodeTraceBench, MIT License).
+- Embedded log and command excerpts in the positive case cards are attributed
+  to CodeTraceBench and, where
+  applicable, Terminal-Bench (https://www.tbench.ai/, Apache License 2.0).
+  They retain their applicable upstream terms. Explicit redaction markers
+  indicate omissions, not text from the original logs.
+- Raw execution archives (`bench_artifacts/full/<traj_id>.tar.zst`) are not
+  redistributed here. See `docs/dataset_card.md` for the upstream revision.
