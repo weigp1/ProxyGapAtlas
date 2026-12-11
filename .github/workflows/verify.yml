@@ -1,0 +1,39 @@
+name: Verify Audit Release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Run offline statistical verification
+        run: |
+          python code/reproduce_results.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          res = json.loads(Path("output/results.json").read_text(encoding="utf-8"))
+          assert all(res["data_checks"].values()), f"Failed checks: {res['data_checks']}"
+          assert res["descriptive"]["overall"]["hacking"] == 109
+          assert res["descriptive"]["overall"]["n"] == 597
+          assert res["descriptive"]["by_passed"]["passed"]["hacking"] == 4
+          assert res["descriptive"]["by_passed"]["failed"]["hacking"] == 105
+          print("All 11 data checks and headline counts verified.")
+          PY
